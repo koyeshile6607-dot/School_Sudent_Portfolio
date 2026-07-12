@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portfolio | Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="index.html">Kay-Oye<span>School</span>Portfolio</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="project.html">Projects</a></li>
+          <li><a href="planner.html">Planner</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <strong><p class="form-note">Academic Planner</p></strong>
+          <h1>Keep track of assignments, study tasks, and deadlines.</h1>
+          <p>The student planner provides an interactive interface for adding tasks, marking them as completed, and removing items once they are done.</p>
+        </div>
+        <div class="task-panel">
+          <h2>How it works</h2>
+          <p>Add a task title and choose a due date. Use the buttons to complete or delete tasks as you work through your study plan.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container grid-2">
+        <div class="task-panel">
+          <h2>Add a new task</h2>
+          <form id="task-form">
+            <div class="form-group">
+              <label for="task-title">Task title</label>
+              <input id="task-title" name="task-title" type="text" placeholder="Finish science assignment" required>
+            </div>
+            <div class="form-group">
+              <label for="task-date">Due date</label>
+              <input id="task-date" name="task-date" type="date">
+            </div>
+            <button class="btn" type="submit">Add task</button>
+          </form>
+        </div>
+        <div class="task-panel">
+          <h2>Current tasks</h2>
+          <ul id="task-list" class="task-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container project-card">
+        <h3>Planner details</h3>
+        <p>This feature demonstrates JavaScript event handling, DOM updates, and dynamic content changes. It uses an array of task objects and render logic to keep the list current.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Kay-OyeSchoolPortfolio</strong>
+        <p class="footer-note">A practical tool for academic task organization.</p>
+      </div>
+      <div>
+        <strong>Navigation</strong>
+        <ul class="detail-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="project.html">Projects</a></li>
+        </ul>
+      </div>
+      <div>
+        <strong>Contact</strong>
+        <p class="footer-note">k.oyeshile6607@miva.edu.ng</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portfolio | Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="index.html">Kay-Oye<span>School</span>Portfolio</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="project.html">Projects</a></li>
+          <li><a href="planner.html">Planner</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="form-note">Get in touch</p>
+          <h1>Contact me for questions about the portfolio or student tools.</h1>
+          <p>This section includes a contact form with validation so users can submit a message with a valid email and phone number.</p>
+        </div>
+        <div class="contact-panel">
+          <h2>Contact details</h2>
+          <p>Use this form to share feedback, ask about the project, or connect for school collaboration.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container grid-2">
+        <div class="contact-panel">
+          <h2>Send a message</h2>
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your full name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input id="email" name="email" type="email" placeholder="your@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input id="phone" name="phone" type="tel" placeholder="0712345678" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Write your message here" required></textarea>
+            </div>
+            <button class="btn" type="submit">Submit message</button>
+          </form>
+          <div id="form-feedback" class="feedback"></div>
+        </div>
+
+        <div class="contact-panel">
+          <h2>Form requirements</h2>
+          <ul class="detail-list">
+            <li>All fields must be completed before submission.</li>
+            <li>Email addresses must match a standard email format.</li>
+            <li>Phone numbers must contain only digits.</li>
+          </ul>
+          <p class="form-note">This page demonstrates form validation, semantic fields, and a polished school project contact page.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Kay-OyeSchoolPortfolio</strong>
+        <p class="footer-note">A clean and functional student contact page.</p>
+      </div>
+      <div>
+        <strong>Pages</strong>
+        <ul class="detail-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="project.html">Projects</a></li>
+        </ul>
+      </div>
+      <div>
+        <strong>Note</strong>
+        <p class="footer-note">Form actions are handled by JavaScript in the browser.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
